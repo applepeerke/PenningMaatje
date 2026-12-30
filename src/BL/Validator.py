@@ -93,7 +93,7 @@ class Validator(Base):
             elif dirname == input_dir:
                 problem = f'Probleem:\n{OUTPUT_DIR} is gelijk aan {INPUT_DIR}.'
 
-        if not problem:
+        if problem:
             if cf_code == CF_INPUT_DIR:
                 solution = f'Kies een folder die alleen {CSV_FILE}en met geldige {TRANSACTIONS} bevat.\n'
                 if not self._transaction_files:

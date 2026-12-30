@@ -1,1 +1,1 @@
-versie: 1.5
+versie: 1.6
